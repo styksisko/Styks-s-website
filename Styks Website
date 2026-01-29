@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Styks - Home</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #222 0%, #050505 70%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #eee;
+}
+
+/* NAVBAR */
+
+nav {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #ddd;
+    font-size: 14px;
+    letter-spacing: 1px;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.menu a.active,
+.menu a:hover {
+    background: #e32222;
+    color: white;
+}
+
+/* MAIN */
+
+main {
+    min-height: calc(100vh - 80px);
+    display: grid;
+    grid-template-columns: 1fr 500px 1fr;
+    align-items: center;
+    padding: 40px 0;
+}
+
+/* SIDE IMAGES */
+
+.side img {
+    width: 100%;
+    max-width: 350px;
+    opacity: 0.9;
+}
+
+/* CENTER CONTENT */
+
+.center {
+    text-align: center;
+    padding: 0 20px;
+}
+
+.center h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.center p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* BUTTONS */
+
+.buttons {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.buttons a {
+    width: 160px;
+    text-decoration: none;
+    background: #e32222;
+    color: white;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.25s;
+}
+
+.buttons a:hover {
+    background: #ff3b3b;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .side {
+        display: none;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+    <img src="https://media.discordapp.net/attachments/1261638676442517574/1466429966727254056/317395_fzHOorTnal4hRdM.png?ex=697cb6d5&is=697b6555&hm=69c7966edd347e6b98bf25a830183a81ce84a004dd31f4fc7a6098b6d9640c26&=&format=webp&quality=lossless&width=281&height=225" width="150" style="margin-top: 40px;">
+</div>
+
+
+    <div class="menu">
+        <a href="index.html" class="active">HOME</a>
+        <a href="price.html">PRICE LIST</a>
+    </div>
+</nav>
+
+<main>
+
+    <div class="side">
+         <img src="https://media.discordapp.net/attachments/1261638676442517574/1466428009199177881/left.png?ex=697cb502&is=697b6382&hm=f483b374b9d2f950a0f1677eb3c547ff8e04627c3a3871fde9570435fb47e516&=&format=webp&quality=lossless&width=333&height=666" style="margin-left: 330px;">
+
+    </div>
+
+    <div class="center">
+        <h1>About</h1>
+        <p>Hi, I'm Styks and I'm just opening my art commission shop!</p>
+        <p>Check out the price list to see what I have to offer you!</p>
+        <p>Feel free to contact me if you’re interested in buying something:</p>
+
+        <div class="buttons">
+            <a href="https://toyhou.se/Styks">ToyHouse</a>
+            <a href="https://artfight.net/~Styks">Artfight</a>
+            <a href="https://www.instagram.com/nestiusz">Instagram</a>
+            <a href="styks_.#4216">Discord</a>
+            <a href="mailto:styks.website@gmail.com">e-mail</a>
+        </div>
+    </div>
+
+    <div class="side">
+       <img src="https://media.discordapp.net/attachments/1261638676442517574/1466427648631898172/right.png?ex=697cb4ac&is=697b632c&hm=5e137b613269c99ab41f69747b854f863ab86d379c3b937617b48d39c3cdd179&=&format=webp&quality=lossless&width=330&height=666">
+
+    </div>
+
+</main>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Styks - Price List</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background: radial-gradient(circle at top, #222 0%, #050505 70%);
+    font-family:'Segoe UI', Arial, sans-serif;
+    color:#eee;
+}
+
+/* NAV */
+
+nav{
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#ddd;
+    padding:10px 18px;
+    border-radius:25px;
+    transition:.3s;
+}
+
+.menu a.active,
+.menu a:hover{
+    background:#e32222;
+    color:white;
+}
+
+/* CONTENT */
+
+.container{
+    max-width:1300px;
+    margin:auto;
+    padding:60px 30px;
+}
+
+.section{
+    margin-bottom:80px;
+}
+
+.section h2{
+    font-family:Georgia, serif;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.section p{
+    color:#bbb;
+    margin-bottom:25px;
+}
+
+/* GRID */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(180px,1fr));
+    gap:20px;
+}
+
+.grid img{
+    width:100%;
+    border-radius:12px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.grid img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px rgba(255,0,0,.25);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:700px){
+    nav{
+        padding:0 20px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+    <img src="https://media.discordapp.net/attachments/1261638676442517574/1466429966727254056/317395_fzHOorTnal4hRdM.png?ex=697cb6d5&is=697b6555&hm=69c7966edd347e6b98bf25a830183a81ce84a004dd31f4fc7a6098b6d9640c26&=&format=webp&quality=lossless&width=281&height=225" width="150" style="margin-top: 40px;">
+</div>
+
+    <div class="menu">
+        <a href="index.html">HOME</a>
+        <a href="price.html" class="active">PRICE LIST</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Portrait (Headshot / Bust)</h2>
+        <p>$10/35PLN - For a symmetrical icon/gif<br>
+$15/52,50PLN - Headshot drawn at an angle or from a different perspective, with or without shading and background</p>
+
+        <div class="grid">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466436799264981043/MyIwIZvddpT9KMLLn5X7lReEwfKJM5OzfAugPpIIetI5LpdfldlAsoaWHphm.jpg?ex=697cbd32&is=697b6bb2&hm=7cae028de8c83ab709bcbab2df192720be43bfb628e75fa9b4ed859be87ccd1a&=&format=webp&width=666&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466436877333692558/97148881_p9EDujk5uN4kcDK.png?ex=697cbd44&is=697b6bc4&hm=5e9ecc8e39b42a41a456f8d6047a9eea3fdc1ece885336d550c802a1f37fe18e&=&format=webp&quality=lossless&width=241&height=263">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466437664629850370/97925915_11k95WuA8MhDsf8.png?ex=697cbe00&is=697b6c80&hm=379498c314fa1b7eb1ce2f092e6ffdc1d6a24cae711307d6563e7f8249d9372d&=&format=webp&quality=lossless&width=555&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466437995639996548/102813656_5xkXeKeSrRxYacI.png?ex=697cbe4f&is=697b6ccf&hm=1ef80b04c5e9ddfe6f9dc509d6b3243efb60bd769e8e7f56675126bf2222b325&=&format=webp&quality=lossless&width=666&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466438316600856646/Untitled278_20260127174838.png?ex=697cbe9b&is=697b6d1b&hm=5c0fc5a5c3e70606f72ad2ad393ef6acd3dfcd55bb6b53db83b0d0b7a39dc3f6&=&format=webp&quality=lossless&width=272&height=263">
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Half Body</h2>
+        <p>$$20/70PLN - illustrated from an angled or alternative perspective, optionally with shading or simple background<br>
++$5/17,50PLN - detailed background d</p>
+
+        <div class="grid">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466438645748727953/95984410_npBNX5TNaIWNBeE.png?ex=697cbeea&is=697b6d6a&hm=b4202e4a0adfb5e30d1a02cf91e7c1401340cdf9f141a3e8df671ecc5a79d296&=&format=webp&quality=lossless&width=503&height=665">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466438897117565020/108257972_cSfLkG98R08F64T.png?ex=697cbf26&is=697b6da6&hm=84c06fc5f2cdbb2bca706cda1cb44c5caa1730533977c882cbe2a48a41b56115&=&format=webp&quality=lossless&width=410&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466438980433346782/102806802_xOTAppBmmSY29hD_1.png?ex=697cbf3a&is=697b6dba&hm=99269e88a0aa45c8e1d6d5227aec09bb3e89a93934e99ca83697819ebbfae74b&=&format=webp&quality=lossless&width=666&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466458387897254155/107853848_qWp0YRLL883M4aU_1.jpg?ex=697cd14d&is=697b7fcd&hm=f217144e71cee14f853f56668da3095cb31fcef537717a0344903e57b5f6b839&=&format=webp&width=592&height=666">
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Full Body</h2>
+        <p>$45/158PLN - Reference sheet – includes a full-body, symmetrical head, and half-body illustration, plus any character-held items, without background or shading</p>
+
+        <div class="grid">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466440133963157647/110121555_uz26FGXtAUL82UX_1.jpg?ex=697cc04d&is=697b6ecd&hm=4d4a3ed85572467b2d008dca05b9065cec29d0de59ebbeaec6f936366cd41bb2&=&format=webp&width=666&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466440166309892137/8a5ac487-b731-4dc0-ac3b-30fa8bb946f7.jpg?ex=697cc054&is=697b6ed4&hm=2f045b28a4960c06471eb50ba6ee7059281bbb8e10ac3f4d98797b1cd4ea8d1e&=&format=webp&width=980&height=588">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466440186865914049/556ece8f-b76b-4e0a-b13b-5f6dd2f8bdd6.jpg?ex=697cc059&is=697b6ed9&hm=ae44b219b4068cf77511054f4020b91ead8d66180bf73308c5045a0a2ec3cc37&=&format=webp&width=666&height=666">
+           
+        </div>
+       <div class="grid">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466440760332255438/105132223_fO5GyNcyzTJ6ykh.png?ex=697cc0e2&is=697b6f62&hm=6415ddbb4524f2e6b5a8aedd963ff7cb7bbc009e9e5a595335c456303915b926&=&format=webp&quality=lossless&width=833&height=666" style="margin-top: 40px";>
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466440787083395220/MIa0QzxkBBKg5wSMgasb3UmrqiFlCa5sKxxVq1dkVg3mwwtSxXuCy697F1gv.png?ex=697cc0e8&is=697b6f68&hm=5e14a18868e2e4c8385ecd512c18bb8d8f2a744c5dec9d632acdca4a721551ca&=&format=webp&quality=lossless&width=666&height=666" style="margin-top: -100px;">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466457530770260166/98340995_J9nNRowJAhlWD94.jpg?ex=697cd080&is=697b7f00&hm=9a4fcbbf84d8474cf95b2303977e63cbf7ca07fa7ade872a2f07c2ebe401e93b&=&format=webp&width=872&height=616" style="margin-top: 40px;">
+
+       </div>
+    </div>
+
+    <div class="section">
+        <h2>Reference</h2>
+        <p>$45/158PLN - Reference sheet – includes a full-body, symmetrical head, and half-body illustration, plus any character-held items, without background or shading</p>
+
+        <div class="grid">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466441374395011133/107583398_fdrArDkHDXVsYLe.jpg?ex=697cc174&is=697b6ff4&hm=cb3f78e62f82e562fd1322db1726e548831b94b51d3cd2ba5d6f851fa5491135&=&format=webp&width=592&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466441561897177131/95932002_fD7WUBkAfBI3Q2h.png?ex=697cc1a1&is=697b7021&hm=b4e6aa5818f8d26e7caca30899e36b48ba4d2ab71f744ebffefe2ebb9f021561&=&format=webp&quality=lossless&width=499&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466441555723288636/95768827_4l3WRjTVttQPRTP.png?ex=697cc1a0&is=697b7020&hm=eaadc798103c3b87314b308e656f5254bcb9d3ba4d816480ece2ec622e26f9a3&=&format=webp&quality=lossless&width=476&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466461694518886541/107800237_qQHJBnQJ1MKbtYI.png?ex=697cd461&is=697b82e1&hm=e349c254ce7f473de7f080f78ca2c2e98f1c6236bf9f95c364e0795c5e87824f&=&format=webp&quality=lossless&width=592&height=666">
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Extras</h2>
+        <p>$50/175,50PLN - scene<br>
++50% base price - additional character <br>
++$5/17,50PLN - detailed background<br>
++$10/35PLN - for gore or adult/mature content<br>
+Example: full-body illustration ($30) with three characters ($30 + $15 + $15) and a detailed background (+$5)</p>
+
+        <div class="grid">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466447714240827617/Psziu3ux5EXVZFb8IfMKyFzdrltn3NePBEi8cHlwAyOCMIK5sUGZiyBkFztM.webp?ex=697cc75c&is=697b75dc&hm=7f9601d3ff545d2212152732276be0c689c6b0a6b206b1efe050bb406c4d5840&=&format=webp&width=500&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466454896629776624/Screenshot_2026-01-29-16-27-54-590_com.instagram.android-edit.jpg?ex=697cce0c&is=697b7c8c&hm=c063f8f046050b40ffc741fdfbc0cfd3bb78fd1f1a885cd5153cc33a54bfee1c&=&format=webp&width=671&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466447837481926825/114122411_yLsHRXloiS22333.png?ex=697cc779&is=697b75f9&hm=e65a8f955c47b0dc59943f798bd8aa7317054434d45dc75a3d112d586a5122af&=&format=webp&quality=lossless&width=686&height=666">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466460263380160654/Screenshot_2026-01-29-16-48-39-557_com.instagram.android-edit.jpg?ex=697cd30c&is=697b818c&hm=320c1b98d3a2b0c0770cc161658f2561677b6b4973f16e3b30d21c385ad2acf8&=&format=webp&width=584&height=665">
+            
+        </div>
+ <div class="grid">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466447842989310178/105116124_UdEKitlyvfzrx4n.png?ex=697cc77b&is=697b75fb&hm=d43e7e3e6deb89ab7039b5e9894eae64f197852c94db1a670a2a96c0a310ac8e&=&format=webp&quality=lossless&width=980&height=588" style="margin-top: 40px;"> 
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466460254857330852/Screenshot_2026-01-29-16-49-13-343_com.instagram.android-edit.jpg?ex=697cd30a&is=697b818a&hm=fb2c688300273f285c566999f1db25e3d40ce211b6178b668d7f79a976b8be3a&=&format=webp&width=683&height=666" style="margin-top: -80px;">
+            <img src="https://media.discordapp.net/attachments/1261638676442517574/1466459231732367463/32298dae-b0ef-4ef0-95bc-a718682e5af7.jpg?ex=697cd216&is=697b8096&hm=36314a48176b4bbd35fe8a148c8a8013c87cd5387b842e9e3256cc276b9b28b7&=&format=webp&width=869&height=666" style="margin-top: -40px;">
+
+    </div>
+
+</div>
+
+</body>
+</html>
